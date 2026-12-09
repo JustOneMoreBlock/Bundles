@@ -1,5 +1,5 @@
 {
-  "snapshot": "26.4-rc-2",
-  "server_jar": "https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar",
+  "snapshot": "26.4",
+  "server_jar": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
   "bundles": "minecart_improvements,redstone_experiments,trade_rebalance,vanilla"
 }
